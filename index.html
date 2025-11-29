@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiles</title>
+
+    <!-- Google Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-wrapper">
+                <div class="logo">
+                    <a href="/" class="site-title">
+                        <img src="/images/Group 1.svg" alt="logo">
+                    </a>
+                </div>
+                <div class="nav-menu">
+                    <div class="nav-menu__title">
+                        <h1>
+                            monblanproject
+                        </h1>
+
+                        <span>
+                            Start on  17-02-2016
+                        </span>
+                    </div>
+                    <div class="nav-menu__activity">
+                        <span>
+                            <strong>870</strong> posts
+                        </span>
+                        <span>
+                           <strong>11,787</strong>  followers
+                        </span>
+                        <span>
+                            <strong>112</strong> following
+                        </span>
+                    </div>
+                    <div class="nav-menu__date">
+                        <span>Date</span> 
+                        <div class="flatpickr-wrapper">
+                            <input type="text" placeholder="From" data-input>
+
+                            <a class="input-button" title="clear" data-clear>
+                                ✖
+                            </a>
+
+                            <a class="input-button" title="toggle" data-toggle>
+                                📅
+                            </a>
+                        </div>
+
+                        <div class="flatpickr-wrapper">
+                            <input type="text" placeholder="Select Date.." data-input>
+
+                            <a class="input-button" title="clear" data-clear>
+                                ✖
+                            </a>
+
+                            <a class="input-button" title="toggle" data-toggle>
+                                📅
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content">
+        <section class="cards-section">
+            <div class="container">
+
+                <div class="filter-buttons">
+                    <button id="listBtn">
+                        <svg width="24" height="22" viewBox="0 0 24 22"  xmlns="http://www.w3.org/2000/svg">
+                            <rect width="6" height="6" fill="#C8C7C7"/>
+                            <rect y="8" width="6" height="6" fill="#C8C7C7"/>
+                            <rect y="16" width="6" height="6" fill="#C8C7C7"/>
+                            <rect x="9" y="10" width="15" height="2" fill="#C8C7C7"/>
+                            <rect x="9" y="18" width="15" height="2" fill="#C8C7C7"/>
+                            <rect x="9" y="2" width="15" height="2" fill="#C8C7C7"/>
+                        </svg>
+
+                    </button>
+                    <button id="gridBtn">
+                        <svg width="22" height="22" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="6" height="6" fill="#C8C8C8"/>
+                            <rect x="8" width="6" height="6" fill="#C8C8C8"/>
+                            <rect x="16" width="6" height="6" fill="#C8C8C8"/>
+                            <rect y="8" width="6" height="6" fill="#C8C8C8"/>
+                            <rect y="16" width="6" height="6" fill="#C8C8C8"/>
+                            <rect x="8" y="8" width="6" height="6" fill="#C8C8C8"/>
+                            <rect x="8" y="16" width="6" height="6" fill="#C8C8C8"/>
+                            <rect x="16" y="8" width="6" height="6" fill="#C8C8C8"/>
+                            <rect x="16" y="16" width="6" height="6" fill="#C8C8C8"/>
+                        </svg>
+
+                    </button>
+                </div>
+
+                <div class="cards grid" id="cards">
+                    <div class="card">
+                        <img src="/images/1.jpg" />
+                        <div class="info-block">
+                            <span>Today</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="info-block">
+                            <span>19.02.2023</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-block">
+                            <span>Image upload:</span>
+                            <span>11-04-2016</span>
+                        </div>
+                    </div>
+
+
+                    <div class="card">
+                        <img src="/images/2.jpg" />
+                        <div class="info-block">
+                            <span>Today</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="info-block">
+                            <span>19.02.2023</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-block">
+                            <span>Image upload:</span>
+                            <span>11-04-2016</span>
+                        </div>
+                    </div>
+
+
+                    <div class="card">
+                        <img src="/images/3.jpg" />
+                        <div class="info-block">
+                            <span>Today</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="info-block">
+                            <span>19.02.2023</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-block">
+                            <span>Image upload:</span>
+                            <span>11-04-2016</span>
+                        </div>
+                    </div>
+
+
+                    <div class="card">
+                        <img src="/images/4.jpg" />
+                        <div class="info-block">
+                            <span>Today</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="info-block">
+                            <span>19.02.2023</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-block">
+                            <span>Image upload:</span>
+                            <span>11-04-2016</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="/images/5.jpg" />
+                        <div class="info-block">
+                            <span>Today</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="info-block">
+                            <span>19.02.2023</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-block">
+                            <span>Image upload:</span>
+                            <span>11-04-2016</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="/images/6.jpg" />
+                        <div class="info-block">
+                            <span>Today</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="info-block">
+                            <span>19.02.2023</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-block">
+                            <span>Image upload:</span>
+                            <span>11-04-2016</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="/images/7.jpg" />
+                        <div class="info-block">
+                            <span>Today</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="info-block">
+                            <span>19.02.2023</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-block">
+                            <span>Image upload:</span>
+                            <span>11-04-2016</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="/images/8.jpg" />
+                        <div class="info-block">
+                            <span>Today</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="info-block">
+                            <span>19.02.2023</span>
+                            <div class="counts">
+                                <div class="counts-likes">
+                                    <img src="/images/icons/heart.svg" class="info-block__icon" alt="icon"> <span>15</span>  
+                                </div>
+                                <div class="counts-comments">
+                                    <img src="/images/icons/comment.svg" class="info-block__icon" alt="icon"> <span>67</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-block">
+                            <span>Image upload:</span>
+                            <span>11-04-2016</span>
+                        </div>
+                    </div>
+                
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+
+
+<script>
+    const listBtn = document.getElementById('listBtn');
+    const gridBtn = document.getElementById('gridBtn');
+    const cards = document.getElementById('cards');
+
+
+    listBtn.onclick = () => {
+        listBtn.classList.add('active');
+        gridBtn.classList.remove('active');
+
+        cards.classList.remove('grid');
+        cards.classList.add('list');
+    };
+
+
+    gridBtn.onclick = () => {
+        gridBtn.classList.add('active');
+        listBtn.classList.remove('active');
+
+        cards.classList.remove('list');
+        cards.classList.add('grid');
+    };
+
+  flatpickr(".flatpickr-wrapper", {
+    wrap: true,        // <--- must have
+    clickOpens: true, // важливо для external elements
+    allowInput: true,
+  });
+</script>
+</body>
+</html>
