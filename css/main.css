@@ -1,6 +1,4 @@
-/* ...existing code... */
-
-/* Базові змінні */
+/* CSS Variables */
 :root{
   --bg: #f7f7fb;
   --card: #ffffff;
@@ -78,26 +76,22 @@ a:hover, a:focus { color: color-mix(in srgb, var(--accent) 80%, black); outline:
   box-shadow: 10px 5px 5px #0000001c;
 }
 
-/* ...existing code... */
-
 /* Buttons */
 .button {
-  display: inline-block;
-  padding: 0.5rem 1rem;
-  font-size: 1rem;
-  font-weight: 500;
-  color: #fff;
-  background: var(--accent);
-  border: none;
-  border-radius: var(--radius);
-  cursor: pointer;
-  transition: background var(--transition);
+    display: flex;
+    padding: 5px 30px;
+    margin: 20px auto;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #929292;
+    border: 1px solid #929292;
+    background: transparent;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background var(--transition);
 }
-.button:hover { background: color-mix(in srgb, var(--accent) 80%, black); }
-.button:disabled { background: rgba(37,99,235,0.5); cursor: not-allowed; }
-
-/* ...existing code... */
-
+.button:hover { background: #fff }
+/* header styles */
 .header {
     position: relative;
 }
@@ -139,7 +133,7 @@ header span {
 
 .header-wrapper {
     display: flex;
-    justify-content: center;
+    justify-content: space-evenly;
     align-items: center;
     width: 100%;
 }
@@ -170,12 +164,10 @@ header span {
 
 }
 
-
-
-
 /* content styles */
 .content {
     position: relative;
+    padding: 0 0 120px 0;
 }
 
 .content::after {
